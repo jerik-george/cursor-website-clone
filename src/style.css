@@ -1,0 +1,81 @@
+:root {
+  --text-color-primary: #edecec;
+  --text-color-secondary: #8e8e8e;
+  --text-color-btn: #14120b;
+  --text-color-link: #f54e00;
+  --bg-color-primary: #1b1913;
+  --bg-color-secondary: #14120b;
+}
+
+@font-face {
+  font-family: CursorGothic;
+  src: url("/public/fonts/CursorGothic-Regular.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400;
+  font-style: normal;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: CursorGothic;
+  font-weight: 400;
+  background-color: var(--bg-color-primary);
+}
+
+h1 {
+  font-size: 1.625rem;
+  line-height: 1.25;
+  letter-spacing: -0.325px;
+}
+
+h3 {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+q {
+  font-size: 1rem;
+  line-height: 1.5;
+  letter-spacing: 0.08px;
+}
+
+.h2-xl {
+  font-size: 4.5rem;
+  line-height: 1.1;
+  letter-spacing: -2.16px;
+}
+
+.h2-lg {
+  font-size: 2.25rem;
+  line-height: 1.2;
+  letter-spacing: -0.72px;
+}
+
+.h2-md {
+  font-size: 1.625rem;
+  line-height: 1.25;
+  letter-spacing: -0.325px;
+}
+
+.h2-sm {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  letter-spacing: 0.14px;
+}
+
+.h3-card {
+  font-size: 1.375rem;
+  line-height: 1.3;
+  letter-spacing: -0.11px;
+}
+
+.h3-footer {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  letter-spacing: 0.14px;
+}
