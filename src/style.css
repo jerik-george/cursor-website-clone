@@ -199,3 +199,36 @@ ul li a:hover {
   min-height: 680px;
   width: 100%;
 }
+
+/* Trusted By Section */
+.trusted-by-section {
+  padding-bottom: 2.1rem;
+}
+
+.trusted-by-section-heading {
+  margin-bottom: 1.4rem;
+  text-align: center;
+}
+
+.trusted-by-logo-cards {
+  display: grid;
+
+  grid-template-columns: repeat(8, 1fr);
+  gap: 0.625rem;
+}
+
+.trusted-by-card {
+  height: 6.25rem;
+  width: 100%;
+  border-radius: 4px;
+  background-color: var(--bg-color-secondary);
+  padding: 0 0.469rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.trusted-by-logo {
+  height: 2.5rem;
+  width: auto;
+}
