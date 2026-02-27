@@ -3,8 +3,9 @@
   --text-color-secondary: #8e8e8e;
   --text-color-btn: #14120b;
   --text-color-link: #f54e00;
-  --bg-color-primary: #1b1913;
-  --bg-color-secondary: #14120b;
+  --bg-color-primary: #14120b;
+  --bg-color-secondary: #1b1913;
+  --bg-color-hover-white-btn: #d7d6d5;
 }
 
 @font-face {
@@ -19,11 +20,14 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: CursorGothic;
+  font-weight: 400;
 }
 
 body {
   font-family: CursorGothic;
   font-weight: 400;
+  color: #edecec;
   background-color: var(--bg-color-primary);
 }
 
@@ -42,6 +46,20 @@ q {
   font-size: 1rem;
   line-height: 1.5;
   letter-spacing: 0.08px;
+}
+
+button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.container {
+  max-width: 1300px;
+  margin: 0 auto;
 }
 
 .h2-xl {
@@ -78,4 +96,106 @@ q {
   font-size: 0.875rem;
   line-height: 1.5;
   letter-spacing: 0.14px;
+}
+
+/* Nav Bar */
+.nav-contents {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 52px;
+}
+
+.nav-logo-image {
+  width: 95.75px;
+}
+
+ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+ul li {
+  list-style: none;
+}
+
+ul li a {
+  color: var(--text-color-primary);
+  text-decoration: none;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  padding: 0.35rem 0.938rem;
+}
+
+ul li a:hover {
+  color: var(--text-color-secondary);
+}
+
+.nav-btns {
+  display: flex;
+  gap: 0.46875rem;
+}
+
+.nav-btn-dark {
+  background-color: var(--bg-color-primary);
+  color: var(--text-color-primary);
+}
+
+.nav-btn-dark:hover {
+  background-color: var(--bg-color-secondary);
+}
+
+.nav-btn-white {
+  background-color: var(--text-color-primary);
+  color: var(--bg-color-primary);
+}
+
+.nav-btn-white:hover {
+  background-color: var(--bg-color-hover-white-btn);
+}
+
+.nav-btn-dark,
+.nav-btn-white {
+  font-size: 0.875rem;
+  line-height: 1;
+  border: 1px solid #edecec33;
+  padding: 0.35rem 0.656rem 0.368rem;
+  border-radius: 999px;
+}
+
+/* Hero Section */
+.hero-section {
+  width: 100%;
+  min-height: 100vh;
+  padding: 7rem 1.25rem 4.2rem;
+}
+
+.hero-content {
+  max-width: 658.32px;
+  text-wrap: balance;
+  margin-bottom: 3.5rem;
+}
+
+.hero-heading {
+  margin-bottom: 1.4rem;
+}
+
+.hero-btn {
+  margin-bottom: 0.476rem;
+  padding: 0.78rem 1.35rem 0.8rem;
+  border-radius: 999px;
+  background-color: var(--text-color-primary);
+  color: var(--bg-color-primary);
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.hero-btn:hover {
+  background-color: var(--bg-color-hover-white-btn);
+}
+
+.hero-image {
+  min-height: 680px;
+  width: 100%;
 }
