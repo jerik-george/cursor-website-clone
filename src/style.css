@@ -63,6 +63,13 @@ a {
   cursor: pointer;
 }
 
+time {
+  font-size: 1rem;
+  line-height: 1.5;
+  letter-spacing: 0.08px;
+  color: var(--text-color-secondary);
+}
+
 .container {
   max-width: 1300px;
   margin: 0 auto;
@@ -102,6 +109,18 @@ a {
   font-size: 0.875rem;
   line-height: 1.5;
   letter-spacing: 0.14px;
+}
+
+.span-link {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--text-color-link);
+  margin-top: 0.933rem;
+  display: inline-block;
+}
+
+.span-link:hover {
+  color: #f54e00bf;
 }
 
 /* Nav Bar */
@@ -285,18 +304,6 @@ ul li a:hover {
   max-width: 382.5px;
 }
 
-.span-link {
-  font-size: 1rem;
-  line-height: 1.5;
-  color: var(--text-color-link);
-  margin-top: 0.933rem;
-  display: block;
-}
-
-.span-link:hover {
-  color: #f54e00bf;
-}
-
 .feature-card-image {
   height: 680px;
   border-radius: 4px;
@@ -371,7 +378,7 @@ ul li a:hover {
 .use-case-cards {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  grid-template-rows: repeat(1, 1fr);
+
   gap: 0.625rem;
 }
 
@@ -404,4 +411,59 @@ ul li a:hover {
   border-radius: 4px;
   height: 391.663px;
   width: 391.663px;
+}
+
+/* Changelog Section */
+.changelog-section {
+  padding: 4.2rem 0;
+}
+
+.changelog-contents h2 {
+  margin-bottom: 1.4rem;
+}
+
+.changelog-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.625rem;
+}
+
+.changelog-card {
+  background-color: #1b1913;
+  padding: 0.994rem 1.094rem 1.25rem;
+  border: 1px solid #edecec06;
+  border-radius: 4px;
+}
+
+.changelog-card:hover {
+  background-color: #201e18;
+}
+
+.changelog-card-top-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.8rem;
+}
+
+.changelog-card-top-row span {
+  border-radius: 3.40282e38px;
+  padding: 0.28rem 0.65rem 0.29rem;
+  border: 1px solid var(--text-color-secondary);
+  font-size: 1rem;
+  line-height: 1.5;
+  letter-spacing: 0.08px;
+  color: var(--text-color-secondary);
+}
+
+.changelog-card-para {
+  font-size: 1rem;
+  line-height: 1.5;
+  letter-spacing: 0.08px;
+  color: var(--text-color-primary);
+  margin-top: 0.817rem;
+}
+
+.changelog-link {
+  margin-top: 1.4rem;
+  display: inline;
 }
