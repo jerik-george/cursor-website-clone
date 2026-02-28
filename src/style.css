@@ -354,3 +354,54 @@ ul li a:hover {
   line-height: 1.5;
   letter-spacing: 0.14px;
 }
+
+/* Use Cases Section */
+.use-cases-section {
+  padding: 4.2rem 0;
+}
+
+.use-case-contents {
+  margin: 2.8rem 0;
+}
+
+.use-case-heading {
+  margin-bottom: 1.4rem;
+}
+
+.use-case-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(1, 1fr);
+  gap: 0.625rem;
+}
+
+.use-case-card {
+  padding: 0.994rem 1.094rem 1.094rem;
+  background-color: var(--bg-color-secondary);
+  max-width: 426.66px;
+  border: 1px solid #edecec06;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+}
+
+.use-case-card-para {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--text-color-secondary);
+}
+
+.use-case-card-span {
+  margin-top: 0.933rem;
+}
+
+.use-case-card-image {
+  padding-top: 1.094rem;
+}
+
+.use-case-card-image img {
+  border: 1px solid #edecec06;
+  border-radius: 4px;
+  height: 391.663px;
+  width: 391.663px;
+}
