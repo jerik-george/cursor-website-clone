@@ -307,7 +307,7 @@ ul li a:hover {
 .feature-card-image {
   height: 680px;
   border-radius: 4px;
-  border: 0.1px solid #edecec04;
+  border: 1px solid #edecec06;
 }
 
 /* Testimonials Section */
@@ -466,4 +466,32 @@ ul li a:hover {
 .changelog-link {
   margin-top: 1.4rem;
   display: inline;
+}
+
+/* Teams Section */
+.team-section {
+  padding: 4.2rem 0;
+}
+
+.team-section-card {
+  padding: 1.094rem;
+  background-color: var(--bg-color-secondary);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  border: 1px solid #edecec06;
+  border-radius: 4px;
+}
+
+.team-card-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 1.875rem 0 0.156rem;
+}
+
+.team-card-image img {
+  width: 840px;
+  border: 1px solid #edecec06;
+  border-radius: 4px;
 }
