@@ -5,7 +5,9 @@
   --text-color-link: #f54e00;
   --bg-color-primary: #14120b;
   --bg-color-secondary: #1b1913;
-  --bg-color-hover-white-btn: #d7d6d5;
+  --bg-color-card-hover-white-btn: #d7d6d5;
+  --bg-color-card-hover: #201e18;
+  --border-color: #edecec06;
 }
 
 @font-face {
@@ -105,12 +107,6 @@ time {
   letter-spacing: -0.11px;
 }
 
-.h3-footer {
-  font-size: 0.875rem;
-  line-height: 1.5;
-  letter-spacing: 0.14px;
-}
-
 .span-link {
   font-size: 1rem;
   line-height: 1.5;
@@ -186,7 +182,7 @@ ul li a:hover {
 }
 
 .nav-btn-white:hover {
-  background-color: var(--bg-color-hover-white-btn);
+  background-color: var(--bg-color-card-hover-white-btn);
 }
 
 .nav-btn-dark,
@@ -226,7 +222,7 @@ ul li a:hover {
 }
 
 .hero-btn:hover {
-  background-color: var(--bg-color-hover-white-btn);
+  background-color: var(--bg-color-card-hover-white-btn);
 }
 
 .hero-image {
@@ -307,7 +303,7 @@ ul li a:hover {
 .feature-card-image {
   height: 680px;
   border-radius: 4px;
-  border: 1px solid #edecec06;
+  border: 1px solid var(--border-color);
 }
 
 /* Testimonials Section */
@@ -335,7 +331,7 @@ ul li a:hover {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  border: 1px solid #edecec06;
+  border: 1px solid var(--border-color);
   border-radius: 4px;
 }
 
@@ -386,7 +382,7 @@ ul li a:hover {
   padding: 0.994rem 1.094rem 1.094rem;
   background-color: var(--bg-color-secondary);
   max-width: 426.66px;
-  border: 1px solid #edecec06;
+  border: 1px solid var(--border-color);
   border-radius: 4px;
   display: flex;
   flex-direction: column;
@@ -407,7 +403,7 @@ ul li a:hover {
 }
 
 .use-case-card-image img {
-  border: 1px solid #edecec06;
+  border: 1px solid var(--border-color);
   border-radius: 4px;
   height: 391.663px;
   width: 391.663px;
@@ -431,12 +427,12 @@ ul li a:hover {
 .changelog-card {
   background-color: var(--bg-color-secondary);
   padding: 0.994rem 1.094rem 1.25rem;
-  border: 1px solid #edecec06;
+  border: 1px solid var(--border-color);
   border-radius: 4px;
 }
 
 .changelog-card:hover {
-  background-color: #201e18;
+  background-color: var(--bg-color-card-hover);
 }
 
 .changelog-card-top-row {
@@ -479,7 +475,7 @@ ul li a:hover {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
-  border: 1px solid #edecec06;
+  border: 1px solid var(--border-color);
   border-radius: 4px;
 }
 
@@ -492,7 +488,7 @@ ul li a:hover {
 
 .team-card-image img {
   width: 840px;
-  border: 1px solid #edecec06;
+  border: 1px solid var(--border-color);
   border-radius: 4px;
 }
 
@@ -526,15 +522,15 @@ ul li a:hover {
 }
 
 .recent-highlights-card {
-  background-color: #201e18;
+  background-color: var(--bg-color-card-hover);
   padding: 0.838rem 0.938rem 0.938rem;
-  border: 1px solid #edecec06;
+  border: 1px solid var(--border-color);
   border-radius: 4px;
   max-width: 620px;
 }
 
 .recent-highlights-card:hover {
-  background-color: #24261e;
+  background-color: #26241e;
 }
 
 .recent-highlights-card-para {
@@ -573,4 +569,109 @@ ul li a:hover {
 
 .final-cta-content h2 {
   margin-bottom: 1.4rem;
+}
+
+/* Footer Section */
+footer {
+  padding: 4.2rem 0 1.875rem;
+  background-color: var(--bg-color-secondary);
+}
+
+footer .container nav {
+  margin-bottom: 6.3rem;
+}
+
+.footer-links-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.625rem;
+}
+
+.h3-footer {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  letter-spacing: 0.14px;
+  padding-bottom: 0.292rem;
+  color: var(--text-color-secondary);
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+.footer-links-grid ul li a {
+  padding: 0.292rem 0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  letter-spacing: 0.14px;
+  color: var(--text-color-primary);
+  display: inline-block;
+}
+
+.footer-last-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.footer-first-col {
+  display: flex;
+  flex-direction: row;
+  gap: 0.9375rem;
+}
+
+.footer-first-col span,
+.footer-first-col span a {
+  color: var(--text-color-secondary);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  letter-spacing: 0.14px;
+}
+
+.footer-first-col span a:hover {
+  color: var(--text-color-primary);
+}
+
+.footer-last-col {
+  display: flex;
+  flex-direction: row;
+  gap: 0.9375rem;
+}
+
+.display-modes,
+.footer-language {
+  background-color: #26241e;
+  border-radius: 999px;
+  display: flex;
+  position: relative;
+}
+
+.overlay-night-mode {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  right: 3px;
+  z-index: 10;
+  border-radius: 999px;
+  background-color: #edecec1a;
+}
+
+.display-mode-btn {
+  padding: 0.35rem 0.656rem 0.368rem;
+  color: #edecec99;
+  position: relative;
+  z-index: 1;
+}
+
+.display-mode-btn:hover {
+  color: var(--text-color-primary);
+}
+
+.footer-language button {
+  color: var(--text-color-primary);
+  padding: 0.35rem 0.656rem 0.368rem;
+  display: flex;
+  gap: 0.3125rem;
 }
