@@ -558,3 +558,19 @@ ul li a:hover {
 .recent-highlights-card-type span {
   color: var(--text-color-secondary);
 }
+
+/* Final CTA Section */
+.final-cta-section {
+  padding: 8.4rem 0;
+}
+
+.final-cta-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.final-cta-content h2 {
+  margin-bottom: 1.4rem;
+}
